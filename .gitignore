@@ -1,0 +1,33 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# ===== 训练输出（体积大，不入库） =====
+runs/
+*.cache
+
+# ===== 数据集（通过脚本下载，不直接入库） =====
+data/datasets/
+data/CPLID_raw/
+data/*.zip
+
+# ===== 大权重（保留轻量 best.pt，忽略自动下载的预训练权重） =====
+weights/yolov8n.pt
+weights/yolov8s.pt
+weights/yolov8m.pt
+
+# ===== 日志与临时文件 =====
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# ===== IDE =====
+.vscode/
+.idea/

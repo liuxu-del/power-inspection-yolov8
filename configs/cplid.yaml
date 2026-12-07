@@ -1,0 +1,6 @@
+path: C:/Users/86186/Doubao/chats/2026-12-07/new-chat/power-inspection-yolov8/data/datasets/CPLID
+train: images/train
+val: images/val
+names:
+  0: insulator
+  1: defect

@@ -1,0 +1,18 @@
+# ===== 核心深度学习框架 =====
+# Windows + NVIDIA GPU 推荐先按 README 单独安装 CUDA 版 PyTorch：
+#   pip install torch==2.5.1 torchvision==0.20.1 --index-url https://download.pytorch.org/whl/cu121
+torch==2.5.1
+torchvision==0.20.1
+
+# ===== YOLOv8 官方库 =====
+ultralytics==8.4.228
+
+# ===== 图像处理与数据处理 =====
+opencv-python>=4.8.0
+numpy>=1.24.0
+pillow>=9.5.0
+pandas>=2.0.0
+matplotlib>=3.7.0
+pyyaml>=6.0
+tqdm>=4.65.0
+requests>=2.31.0
