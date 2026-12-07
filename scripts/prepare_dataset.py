@@ -6,7 +6,7 @@
   1. 读取 CPLID 原始数据集（VOC 格式，标注为 .xml）
   2. 把 VOC 绝对坐标标注转换为 YOLO 归一化标注（.txt）
   3. 按比例随机划分训练集 / 验证集（固定随机种子，保证可复现）
-  4. 复制图片、生成标签，并自动生成训练用 cplid.yaml
+  4. 复制图片、生成标签，并自动生成训练用 yolo.yaml
 
 运行方式：
   python scripts/prepare_dataset.py
@@ -161,7 +161,7 @@ def main():
     # ============================================================
     # 生成训练用 YAML 配置文件（Ultralytics 读取）
     # ============================================================
-    yaml_path = PROJECT_ROOT / "configs" / "cplid.yaml"
+    yaml_path = PROJECT_ROOT / "configs" / "yolo.yaml"
     yaml_text = (
         f"path: {OUT_DIR.as_posix()}\n"        # 数据集根目录（as_posix 用正斜杠，跨平台兼容）
         "train: images/train\n"                # 训练图片相对路径

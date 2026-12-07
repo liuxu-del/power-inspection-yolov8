@@ -1,0 +1,6 @@
+path: D:/YOLO_TRain/power-inspection-yolov8/data/datasets/CPLID
+train: images/train
+val: images/val
+names:
+  0: insulator
+  1: defect

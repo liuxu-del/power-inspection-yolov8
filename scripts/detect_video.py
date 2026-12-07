@@ -1,10 +1,5 @@
 # -*- coding: utf-8 -*-
 """
-视频推理脚本（电力巡检绝缘子缺陷检测 / YOLOv8 + OpenCV）
-------------------------------------------------
-用 OpenCV 逐帧读取视频，YOLOv8 对每帧检测后绘制检测框并写出新视频，
-模拟无人机/巡检机器人沿线路飞行时的连续检测过程。
-
 运行方式：
   python scripts/detect_video.py --source assets/demo.mp4
 """

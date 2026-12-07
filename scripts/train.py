@@ -26,7 +26,7 @@ def parse_args():
     parser = argparse.ArgumentParser(description="YOLOv8 绝缘子缺陷检测训练")
     parser.add_argument("--model", default="yolov8n.pt",
                         help="预训练模型：yolov8n.pt 体积最小，适合 4GB 显存")
-    parser.add_argument("--data", default=str(PROJECT_ROOT / "configs" / "cplid.yaml"),
+    parser.add_argument("--data", default=str(PROJECT_ROOT / "configs" / "yolo.yaml"),
                         help="数据集配置文件路径")
     parser.add_argument("--epochs", type=int, default=100,
                         help="训练总轮数")

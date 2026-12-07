@@ -1,10 +1,5 @@
 # -*- coding: utf-8 -*-
 """
-图片推理脚本（电力巡检绝缘子缺陷检测 / YOLOv8）
-------------------------------------------------
-对单张图片或整个文件夹进行检测，输出画好检测框的结果图片，
-并在控制台打印每个目标的类别、置信度和坐标。
-
 运行方式：
   python scripts/detect_image.py --source assets/demo.jpg
   python scripts/detect_image.py --source data/test_images

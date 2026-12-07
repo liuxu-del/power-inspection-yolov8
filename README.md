@@ -27,7 +27,8 @@
 ```
 power-inspection-yolov8/
 ├── configs/
-│   └── cplid.yaml            # 数据集配置（路径、类别名）
+│   ├── yolo.yaml             # 数据集配置（路径、类别名）
+│   └── val.yaml              # 验证用数据集配置
 ├── data/                     # 数据集（脚本下载，不入库）
 ├── scripts/
 │   ├── prepare_dataset.py    # 解压 + VOC转YOLO + 划分训练/验证集

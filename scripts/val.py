@@ -20,7 +20,7 @@ def parse_args():
     parser = argparse.ArgumentParser(description="YOLOv8 模型评估")
     parser.add_argument("--weights", default=str(PROJECT_ROOT / "weights" / "best.pt"),
                         help="待评估的模型权重路径")
-    parser.add_argument("--data", default=str(PROJECT_ROOT / "configs" / "cplid.yaml"),
+    parser.add_argument("--data", default=str(PROJECT_ROOT / "configs" / "yolo.yaml"),
                         help="数据集配置文件")
     parser.add_argument("--imgsz", type=int, default=640, help="评估输入尺寸")
     parser.add_argument("--batch", type=int, default=8, help="评估批大小")

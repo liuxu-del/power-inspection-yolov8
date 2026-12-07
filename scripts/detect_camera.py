@@ -1,10 +1,5 @@
 # -*- coding: utf-8 -*-
 """
-摄像头实时推理脚本（电力巡检绝缘子缺陷检测 / YOLOv8 + OpenCV）
-------------------------------------------------
-打开本机摄像头（或巡检机器人搭载的 USB 摄像头），实时检测并显示结果，
-按键盘 q 退出。可直接用于机器人视觉模块的实时演示。
-
 运行方式：
   python scripts/detect_camera.py
   python scripts/detect_camera.py --camera 0
